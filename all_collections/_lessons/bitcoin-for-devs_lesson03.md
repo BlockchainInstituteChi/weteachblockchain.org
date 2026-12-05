@@ -58,7 +58,7 @@ The mining reward plays a very important role in providing economic incentives t
 
 <img src="/assets/img/courses/bitcoin-for-developers/Halving-01.jpg"  />
 
-When the Bitcoin network was launched in 2009, the reward was 50 BTC per block. This reward halves (called halving) every 4 years (or 210,000 mined blocks) until it reaches an amount too small to transfer on the Bitcoin network. The current block reward is 6.25 bitcoin, as it has halved three times from the original 50 BTC reward. The last Bitcoin was originally scheduled for the year 2140, but due to variations in difficulty adjustments, will likely occur before then.
+When the Bitcoin network was launched in 2009, the reward was 50 BTC per block. This reward halves (called halving) every 4 years (or 210,000 mined blocks) until it reaches an amount too small to transfer on the Bitcoin network. The current block reward is 3.125 bitcoin, following the fourth halving in April 2024 at block 840,000, which cut the reward from 6.25 to 3.125 BTC; the next halving is estimated at block 1,050,000 (around April 2028), which will reduce it to 1.5625 BTC. Halvings happen at fixed block intervals rather than exactly every four years. The last Bitcoin was originally scheduled for the year 2140, but due to variations in difficulty adjustments, will likely occur before then.
 
 To create a valid block and win the competition, a miner needs to validate all the transactions in the block and then find a hash for the block that meets with the current network requirements.
 
